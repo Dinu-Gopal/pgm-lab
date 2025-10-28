@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Showcase</title>
+    <style>
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #333;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            letter-spacing: 1px;
+        }
+
+        main {
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .book-list {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 20px;
+            width: 100%;
+        }
+
+        .book {
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            width: 250px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+
+        .book:hover {
+            transform: scale(1.05);
+        }
+
+        .book img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .book-details {
+            padding: 15px;
+        }
+
+        .book h2 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+
+        .author {
+            font-style: italic;
+            color: #555;
+            margin-bottom: 10px;
+        }
+
+        .description {
+            font-size: 1rem;
+            color: #777;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #333;
+            color: #fff;
+            margin-top: 30px;
+        }
+
+        footer p {
+            font-size: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Book Showcase</h1>
+    </header>
+    
+    <main>
+        <section class="book-list">
+            <article class="book">
+                <img src="https://via.placeholder.com/150" alt="Book 1">
+                <div class="book-details">
+                    <h2>The Great Adventure</h2>
+                    <p class="author">by John Doe</p>
+                    <p class="description">A thrilling journey through unknown lands, filled with mystery and adventure.</p>
+                </div>
+            </article>
+
+            <article class="book">
+                <img src="https://via.placeholder.com/150" alt="Book 2">
+                <div class="book-details">
+                    <h2>Science of the Future</h2>
+                    <p class="author">by Jane Smith</p>
+                    <p class="description">Explore the potential breakthroughs that may shape the world of tomorrow.</p>
+                </div>
+            </article>
+
+            <article class="book">
+                <img src="https://via.placeholder.com/150" alt="Book 3">
+                <div class="book-details">
+                    <h2>Dark Shadows</h2>
+                    <p class="author">by Emily Brown</p>
+                    <p class="description">A suspenseful horror novel that will keep you up all night.</p>
+                </div>
+            </article>
+        </section>
+    </main>
+    
+    <footer>
+        <p>Book Showcase &copy; 2025</p>
+    </footer>
+</body>
+</html>
